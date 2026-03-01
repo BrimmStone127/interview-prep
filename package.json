@@ -1,0 +1,16 @@
+{
+  "name": "interview-prep",
+  "version": "1.0.0",
+  "description": "Senior Software Engineer Interview Preparation",
+  "type": "module",
+  "scripts": {
+    "practice": "node algorithms/functional-patterns.js",
+    "test": "node --test"
+  },
+  "keywords": ["interview", "practice"],
+  "author": "Clayton",
+  "license": "MIT",
+  "dependencies": {
+    "ramda": "^0.30.1"
+  }
+}
